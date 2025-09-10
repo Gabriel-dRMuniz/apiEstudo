@@ -1,0 +1,6 @@
+@_0809_AttAPI_HostAddress = http://localhost:5290
+
+GET {{_0809_AttAPI_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
